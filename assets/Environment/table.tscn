@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dmdna4hahdotv"]
+
+[node name="Table" type="Node3D" unique_id=286101736]
+
+[node name="Bar" type="CSGBox3D" parent="." unique_id=622762294]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19967055, 0.2834214, -0.8008182)
+use_collision = true
+size = Vector3(4, 1.1, 0.7)
+
+[node name="Countertop" type="CSGBox3D" parent="Bar" unique_id=1943583650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044377, 0.57, 0.130126)
+size = Vector3(4.343754, 0.06, 0.53344727)
+
+[node name="Store1" type="CSGBox3D" parent="Bar" unique_id=744762410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.94545496, 0.02875653, 0.23545867)
+size = Vector3(1.628, 0.931, 0.6)
