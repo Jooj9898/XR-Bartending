@@ -3,14 +3,36 @@
 [node name="Table" type="Node3D" unique_id=286101736]
 
 [node name="Bar" type="CSGBox3D" parent="." unique_id=622762294]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.19967055, 0.2834214, -0.8008182)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0.55, -0.801)
 use_collision = true
 size = Vector3(4, 1.1, 0.7)
 
 [node name="Countertop" type="CSGBox3D" parent="Bar" unique_id=1943583650]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044377, 0.57, 0.130126)
-size = Vector3(4.343754, 0.06, 0.53344727)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.044377, 0.57, 0.0034780502)
+size = Vector3(4.343754, 0.06, 0.78674316)
 
 [node name="Store1" type="CSGBox3D" parent="Bar" unique_id=744762410]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.94545496, 0.02875653, 0.23545867)
-size = Vector3(1.628, 0.931, 0.6)
+transform = Transform3D(0.9999999, 6.430539e-05, 0.0004234299, -6.380903e-05, 0.9999994, -0.0011646148, -0.000423505, 0.0011645876, 0.9999992, -0.9564116, 0.048705846, 0.12585044)
+operation = 2
+size = Vector3(1.628, 0.8824922, 0.5973633)
+
+[node name="Store2" type="CSGBox3D" parent="Bar" unique_id=326885089]
+transform = Transform3D(0.9999999, 6.430539e-05, 0.0004234299, -6.380903e-05, 0.9999994, -0.0011646148, -0.000423505, 0.0011645876, 0.9999992, 1, 0.049, 0.126)
+operation = 2
+size = Vector3(1.628, 0.8824922, 0.5973633)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Bar" unique_id=901297390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9500301, 0.01973325, 0.009269953)
+size = Vector3(1.6663208, 0.07543945, 0.70703125)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Bar" unique_id=256867421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.02, 0.009)
+size = Vector3(1.6663208, 0.07543945, 0.70703125)
+
+[node name="LeftCountertop" type="CSGBox3D" parent="Bar" unique_id=1197118796]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.823, 0.57, 1.387)
+size = Vector3(0.787, 0.06, 2)
+
+[node name="RightCountertop" type="CSGBox3D" parent="Bar" unique_id=44041298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.734, 0.57, 1.386)
+size = Vector3(0.787, 0.06, 2)

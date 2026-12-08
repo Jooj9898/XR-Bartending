@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://yeyih7md55t6"]
+
+[node name="Backbar" type="Node3D" unique_id=575129234]
+
+[node name="base" type="CSGBox3D" parent="." unique_id=156396374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+size = Vector3(4, 1, 0.5)
+
+[node name="countertop" type="CSGBox3D" parent="." unique_id=1681475803]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.02, 0)
+size = Vector3(4.1, 0.06, 0.6)
+
+[node name="back" type="CSGBox3D" parent="." unique_id=106842814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0.21)
+size = Vector3(4, 1.2, 0.08)
+
+[node name="shelfRoof" type="CSGBox3D" parent="back" unique_id=487247116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.57500005, -0.19)
+size = Vector3(4, 0.05, 0.3)
+
+[node name="shelfTop" type="CSGBox3D" parent="back" unique_id=578942266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22500014, -0.19)
+size = Vector3(4, 0.05, 0.3)
+
+[node name="shelfMid" type="CSGBox3D" parent="back" unique_id=212892604]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17499995, -0.19)
+size = Vector3(4, 0.05, 0.3)
+
+[node name="shelfBottom" type="CSGBox3D" parent="back" unique_id=829184079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5749999, -0.19)
+size = Vector3(4, 0.05, 0.3)
+
+[node name="rightSupport" type="CSGBox3D" parent="back" unique_id=1697267915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.97, 0, -0.19)
+size = Vector3(0.06, 1.2, 0.3)
+
+[node name="leftSupport" type="CSGBox3D" parent="back" unique_id=242097222]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.97, 0, -0.19)
+size = Vector3(0.06, 1.2, 0.3)

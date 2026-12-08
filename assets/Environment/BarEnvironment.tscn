@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://rokcprsecqkl"]
+
+[ext_resource type="PackedScene" uid="uid://dmdna4hahdotv" path="res://assets/Environment/table.tscn" id="1_b1y8e"]
+[ext_resource type="PackedScene" uid="uid://yeyih7md55t6" path="res://assets/Environment/backbar.tscn" id="2_b1w2y"]
+
+[node name="BarEnvironment" type="Node3D" unique_id=1727930593]
+
+[node name="Table" parent="." unique_id=286101736 instance=ExtResource("1_b1y8e")]
+
+[node name="Backbar" parent="." unique_id=575129234 instance=ExtResource("2_b1w2y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.877)
