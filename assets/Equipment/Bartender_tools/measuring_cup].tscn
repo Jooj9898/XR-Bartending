@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://4jasl3xanbll"]
+
+[ext_resource type="Material" uid="uid://b51gfrv4v7i63" path="res://assets/Environment/Textures/Materials/steel.tres" id="1_vqhxy"]
+
+[node name="MeasuringCup]" type="Node3D" unique_id=937358936]
+
+[node name="Body" type="CSGPolygon3D" parent="." unique_id=14199772]
+polygon = PackedVector2Array(0.02, 0, 0.013, 0.035, 0.024, 0.09, 0.021, 0.09, 0.01, 0.04, 0, 0.04, 0, 0.03, 0.01, 0.03, 0.017, 0, 0.018, 0, 0.019, 0, 0.02, 0)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 32
+smooth_faces = true
+material = ExtResource("1_vqhxy")

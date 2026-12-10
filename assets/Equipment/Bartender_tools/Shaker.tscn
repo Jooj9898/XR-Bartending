@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bmjwe3d6e8x3s"]
+
+[ext_resource type="Material" uid="uid://b51gfrv4v7i63" path="res://assets/Environment/Textures/Materials/steel.tres" id="1_gtex8"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7m2bi"]
+material = ExtResource("1_gtex8")
+top_radius = 0.023
+bottom_radius = 0.043
+height = 0.035
+radial_segments = 32
+rings = 0
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_f2sij"]
+material = ExtResource("1_gtex8")
+top_radius = 0.023
+bottom_radius = 0.023
+height = 0.025
+radial_segments = 32
+rings = 0
+
+[node name="Shaker" type="Node3D" unique_id=610009044]
+
+[node name="Body" type="CSGPolygon3D" parent="." unique_id=24212115]
+polygon = PackedVector2Array(0, 0, 0.03, 0, 0.042, 0.16, 0.038, 0.16, 0.026, 0.006, 0, 0.006, 0, 0.004, 0, 0.002)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 32
+smooth_faces = true
+material = ExtResource("1_gtex8")
+
+[node name="Lid" type="MeshInstance3D" parent="." unique_id=722745511]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.178, 0)
+mesh = SubResource("CylinderMesh_7m2bi")
+
+[node name="Cap" type="MeshInstance3D" parent="." unique_id=295478147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.208, 0)
+mesh = SubResource("CylinderMesh_f2sij")
