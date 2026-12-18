@@ -4,6 +4,8 @@
 [ext_resource type="Script" uid="uid://vaynx1w4tx78" path="res://assets/Equipment/liquid_receiver.gd" id="2_16gqv"]
 [ext_resource type="Script" uid="uid://cpj47p2jxgwe7" path="res://assets/Equipment/Bottles/pour.gd" id="3_wtdk4"]
 
+[ext_resource type="PackedScene" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="4_pick"]
+
 [sub_resource type="CylinderMesh" id="CylinderMesh_7m2bi"]
 material = ExtResource("1_gtex8")
 top_radius = 0.023
@@ -20,15 +22,23 @@ height = 0.025
 radial_segments = 32
 rings = 0
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tool"]
+friction = 0.85
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_physical"]
+height = 0.16
+radius = 0.042
+
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_wtdk4"]
 height = 0.02
-radius = 0.035
+radius = 0.038
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_v0d3p"]
 direction = Vector3(0, 1, 0)
 spread = 3.0
 initial_velocity_min = 0.29999998
 initial_velocity_max = 0.5
+gravity = Vector3(0, -9.8, 0)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fdfwo"]
 albedo_color = Color(0.78039217, 0.8666667, 0.8980392, 1)
@@ -41,9 +51,21 @@ height = 0.006
 radial_segments = 8
 rings = 4
 
-[node name="Shaker" type="Node3D" unique_id=610009044]
+[node name="Shaker" unique_id=610009044 instance=ExtResource("4_pick")]
+mass = 0.35
+collision_mask = 7
+continuous_cd = true
+picked_up_layer = 0
+release_mode = 0
+linear_damp = 1.0
+angular_damp = 2.0
+physics_material_override = SubResource("PhysicsMaterial_tool")
 
-[node name="Body" type="CSGPolygon3D" parent="." unique_id=24212115]
+[node name="CollisionShape3D" parent="." index="0"]
+position = Vector3(0, 0.08, 0)
+shape = SubResource("CylinderShape3D_physical")
+
+[node name="Body" type="CSGPolygon3D" parent="." unique_id=24212115 index="1"]
 polygon = PackedVector2Array(0, 0, 0.03, 0, 0.042, 0.16, 0.038, 0.16, 0.026, 0.006, 0, 0.006, 0, 0.004, 0, 0.002)
 mode = 1
 spin_degrees = 360.0
@@ -51,15 +73,17 @@ spin_sides = 32
 smooth_faces = true
 material = ExtResource("1_gtex8")
 
-[node name="Lid" type="MeshInstance3D" parent="." unique_id=722745511]
+[node name="Lid" type="MeshInstance3D" parent="." unique_id=722745511 index="2"]
+visible = false
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.178, 0)
 mesh = SubResource("CylinderMesh_7m2bi")
 
-[node name="Cap" type="MeshInstance3D" parent="." unique_id=295478147]
+[node name="Cap" type="MeshInstance3D" parent="." unique_id=295478147 index="3"]
+visible = false
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.208, 0)
 mesh = SubResource("CylinderMesh_f2sij")
 
-[node name="LiquidReceiver" type="Area3D" parent="." unique_id=926185772]
+[node name="LiquidReceiver" type="Area3D" parent="." unique_id=926185772 index="4"]
 collision_layer = 524288
 collision_mask = 0
 monitoring = false
@@ -67,22 +91,22 @@ script = ExtResource("2_16gqv")
 capacity_ml = 500.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="LiquidReceiver" unique_id=1294136421]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
 shape = SubResource("CylinderShape3D_wtdk4")
 
-[node name="Pour" type="Marker3D" parent="." unique_id=1717016398]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
+[node name="Pour" type="Marker3D" parent="." unique_id=1717016398 index="5"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
 script = ExtResource("3_wtdk4")
 pour_rate = 100.0
 
 [node name="LiquidParticles" type="GPUParticles3D" parent="Pour" unique_id=1299312241]
 emitting = false
-amount = 100
+amount = 64
 lifetime = 0.6
 process_material = SubResource("ParticleProcessMaterial_v0d3p")
 draw_pass_1 = SubResource("SphereMesh_ptqto")
 
-[node name="liquidray" type="RayCast3D" parent="Pour" unique_id=1192137770]
+[node name="LiquidRay" type="RayCast3D" parent="Pour" unique_id=1192137770]
 target_position = Vector3(0, -0.6, 0)
 collision_mask = 524288
 hit_from_inside = true
