@@ -49,6 +49,7 @@ shape = SubResource("CylinderShape3D_d2ek6")
 [node name="Pour" type="Marker3D" parent="." unique_id=712253182]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0)
 script = ExtResource("3_d2ek6")
+pour_rate = 50.0
 
 [node name="LiquidParticles" type="GPUParticles3D" parent="Pour" unique_id=1381026314]
 emitting = false
