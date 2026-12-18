@@ -5,6 +5,13 @@
 [ext_resource type="Material" uid="uid://c7galx3aq00eu" path="res://assets/Environment/Textures/Materials/dark_wood.tres" id="3_b1w2y"]
 [ext_resource type="PackedScene" uid="uid://cjcr3g0twmb8v" path="res://assets/Equipment/Bottles/gin_bottle.tscn" id="4_2x16a"]
 
+[ext_resource type="PackedScene" path="res://assets/Equipment/Bottles/vodka_bottle.tscn" id="5_vodka"]
+[ext_resource type="PackedScene" path="res://assets/Equipment/Bottles/tonic_bottle.tscn" id="6_tonic"]
+[ext_resource type="PackedScene" path="res://assets/Equipment/Bartender_tools/measuring_cup].tscn" id="7_jigger"]
+[ext_resource type="PackedScene" path="res://assets/Equipment/Bartender_tools/Shaker.tscn" id="8_shaker"]
+[ext_resource type="PackedScene" path="res://assets/Equipment/glass.tscn" id="9_glass"]
+[ext_resource type="Script" path="res://assets/Gameplay/equipment_reset.gd" id="10_reset"]
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0htk"]
 albedo_color = Color(0.20784314, 0.3019608, 0.23529412, 1)
 roughness = 0.85
@@ -17,6 +24,7 @@ roughness = 0.85
 albedo_color = Color(0.84705883, 0.78431374, 0.6666667, 1)
 
 [node name="BarEnvironment" type="Node3D" unique_id=1727930593]
+script = ExtResource("10_reset")
 
 [node name="Table" parent="." unique_id=286101736 instance=ExtResource("1_b1y8e")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0, 0)
@@ -97,4 +105,19 @@ size = Vector3(8, 0.2, 6)
 material = SubResource("StandardMaterial3D_7m2bi")
 
 [node name="GinBottle" parent="." unique_id=1447170456 instance=ExtResource("4_2x16a")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.16, -0.8)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.16, -0.6)
+
+[node name="VodkaBottle" parent="." instance=ExtResource("5_vodka")]
+position = Vector3(-0.35, 1.16, -0.6)
+
+[node name="TonicBottle" parent="." instance=ExtResource("6_tonic")]
+position = Vector3(-0.15, 1.16, -0.6)
+
+[node name="MeasuringCup" parent="." instance=ExtResource("7_jigger")]
+position = Vector3(0.05, 1.16, -0.6)
+
+[node name="Shaker" parent="." instance=ExtResource("8_shaker")]
+position = Vector3(0.24, 1.16, -0.6)
+
+[node name="Glass" parent="." instance=ExtResource("9_glass")]
+position = Vector3(0.43, 1.21, -0.6)
