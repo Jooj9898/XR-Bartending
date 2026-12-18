@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://chteb706fum5u"]
+
+[ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_b58bs"]
+[ext_resource type="ArrayMesh" uid="uid://2egaseanhaxp" path="res://assets/Equipment/Glasses/crystal_tumbler.res" id="2_iq50a"]
+[ext_resource type="Script" uid="uid://p2fsi3v63j5l" path="res://assets/Equipment/model.gd" id="3_iibxm"]
+[ext_resource type="Script" uid="uid://vaynx1w4tx78" path="res://assets/Equipment/liquid_receiver.gd" id="4_rfbqf"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_f2sij"]
+friction = 0.8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_tc14p"]
+height = 0.1
+radius = 0.04
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7m2bi"]
+height = 0.02
+radius = 0.035
+
+[node name="Glass" unique_id=1408311373 instance=ExtResource("1_b58bs")]
+transform = Transform3D(0.08, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 0, 0)
+mass = 0.25
+physics_material_override = SubResource("PhysicsMaterial_f2sij")
+linear_damp = 1.0
+angular_damp = 2.0
+
+[node name="CollisionShape3D" parent="." index="0"]
+shape = SubResource("CylinderShape3D_tc14p")
+
+[node name="Model" type="MeshInstance3D" parent="." index="1" unique_id=1019478606]
+transform = Transform3D(0.0040823678, 0, 0, 0, 0.0042681694, 0, 0, 0, 0.0040822537, 0.00033902025, -0.049733765, -4.1496984e-05)
+mesh = ExtResource("2_iq50a")
+script = ExtResource("3_iibxm")
+
+[node name="LiquidReceiver" type="Area3D" parent="." index="2" unique_id=695612851]
+collision_layer = 524288
+collision_mask = 0
+monitoring = false
+script = ExtResource("4_rfbqf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LiquidReceiver" index="0" unique_id=743008077]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+shape = SubResource("CylinderShape3D_7m2bi")
