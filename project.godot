@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="XR-Bartending"
-run/main_scene="uid://yy16rpwuvkb"
+run/main_scene="uid://d2ublaecytr7m"
 config/features=PackedStringArray("4.7", "Mobile")
 
 [audio]

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cjcr3g0twmb8v"]
+
+[ext_resource type="PackedScene" uid="uid://cgq3q0e13l47r" path="res://assets/Equipment/Bottles/base_bottle.tscn" id="1_gjk3k"]
+[ext_resource type="ArrayMesh" uid="uid://osuwt7bc0r15" path="res://assets/Equipment/Bottles/Models/Sketchfab_Scene_Object013_02 - Default_0.res" id="2_xyoex"]
+[ext_resource type="Script" uid="uid://dnr0vf4j5oe5h" path="res://assets/Equipment/Bottles/bottle_model.gd" id="3_xyoex"]
+
+[node name="GinBottle" unique_id=1447170456 instance=ExtResource("1_gjk3k")]
+
+[node name="Model" parent="." index="1" unique_id=1363543334]
+transform = Transform3D(0.0010205354, 0, 0, 0, -4.4609018e-11, 0.0010205354, 0, -0.0010205354, -4.4609018e-11, -0.5183033, -0.3630291, -0.107616514)
+mesh = ExtResource("2_xyoex")
+script = ExtResource("3_xyoex")
