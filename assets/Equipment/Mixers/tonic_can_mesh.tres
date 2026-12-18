@@ -1,6 +1,6 @@
-[gd_resource type="ArrayMesh" format=4]
+[gd_resource type="ArrayMesh" format=4 uid="uid://cabp6oxxe0a6q"]
 
-[ext_resource type="Texture2D" path="res://assets/Equipment/Mixers/realistic_soda_beer_cans_pack__crushed_2.png" id="1_mh17w"]
+[ext_resource type="Texture2D" uid="uid://ddsjecawra10u" path="res://assets/Equipment/Mixers/realistic_soda_beer_cans_pack__crushed_2.png" id="1_mh17w"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ps7se"]
 resource_name = "Material.003"

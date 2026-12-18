@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://d2ublaecytr7m"]
 
+[ext_resource type="PackedScene" uid="uid://diyu06cw06syv" path="res://addons/godot-xr-tools/player/player_body.tscn" id="1_odwqn"]
 [ext_resource type="PackedScene" uid="uid://cf4fvq6d5wdue" path="res://hands/label.tscn" id="2_dvvwt"]
 [ext_resource type="Script" uid="uid://ox8smfnahvcm" path="res://hands/xr_camera_3d.gd" id="6_xj1fk"]
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="7_qwdmo"]
@@ -191,6 +192,10 @@ ambient_light_color = Color(1, 1, 1, 1)
 [node name="content" type="Node3D" parent="." unique_id=351446812]
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
+
+[node name="PlayerBody" parent="XROrigin3D" unique_id=1761144216 instance=ExtResource("1_odwqn")]
+collision_layer = 524289
+head_behavior_mode = 0
 
 [node name="XRCamera3D" type="XRCamera3D" parent="XROrigin3D" unique_id=1130441161 node_paths=PackedStringArray("spawn_in_front")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.10548, 0)
