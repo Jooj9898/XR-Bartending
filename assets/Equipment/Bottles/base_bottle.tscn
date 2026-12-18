@@ -17,12 +17,12 @@ spread = 3.0
 initial_velocity_min = 0.29999998
 initial_velocity_max = 0.5
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tc14p"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_whbll"]
 albedo_color = Color(0.78039217, 0.8666667, 0.8980392, 1)
 roughness = 0.1
 
 [sub_resource type="SphereMesh" id="SphereMesh_f2sij"]
-material = SubResource("StandardMaterial3D_tc14p")
+material = SubResource("StandardMaterial3D_whbll")
 radius = 0.003
 height = 0.006
 radial_segments = 8

@@ -41,3 +41,26 @@ func empty() -> void:
 	current_ml = 0.0
 	ingredients.clear()
 	update_visual()
+	
+func take_liquid(amount: float) -> Dictionary:
+	var transferred: Dictionary = {}
+
+	if current_ml <= 0.0:
+		return transferred
+
+	var removed = minf(amount, current_ml)
+	var ratio = removed / current_ml
+
+	for ingredient in ingredients.keys():
+		var quantity = ingredients[ingredient] * ratio
+		transferred[ingredient] = quantity
+		ingredients[ingredient] -= quantity
+
+	current_ml -= removed
+
+	if current_ml <= 0.0:
+		empty()
+	else:
+		update_visual()
+
+	return transferred
