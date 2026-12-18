@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://chteb706fum5u"]
 
 [ext_resource type="PackedScene" uid="uid://c8l60rnugru40" path="res://addons/godot-xr-tools/objects/pickable.tscn" id="1_b58bs"]
-[ext_resource type="ArrayMesh" uid="uid://2egaseanhaxp" path="res://assets/Equipment/Glasses/crystal_tumbler.res" id="2_iq50a"]
+[ext_resource type="ArrayMesh" path="res://assets/Equipment/Glasses/crystal_tumbler.res" id="2_iq50a"]
 [ext_resource type="Script" uid="uid://p2fsi3v63j5l" path="res://assets/Equipment/model.gd" id="3_iibxm"]
 [ext_resource type="Script" uid="uid://vaynx1w4tx78" path="res://assets/Equipment/liquid_receiver.gd" id="4_rfbqf"]
 
@@ -27,9 +27,12 @@ height = 0.08
 radial_segments = 32
 rings = 1
 
-[node name="Glass" unique_id=1408311373 instance=ExtResource("1_b58bs")]
-transform = Transform3D(0.08, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 0, 0)
+[node name="Glass" unique_id=1408311373 groups=["serving_glass"] instance=ExtResource("1_b58bs")]
 mass = 0.25
+collision_mask = 7
+continuous_cd = true
+picked_up_layer = 0
+release_mode = 0
 physics_material_override = SubResource("PhysicsMaterial_f2sij")
 linear_damp = 1.0
 angular_damp = 2.0
@@ -54,4 +57,5 @@ shape = SubResource("CylinderShape3D_7m2bi")
 
 [node name="LiquidVisual" type="MeshInstance3D" parent="." index="3" unique_id=1285871134]
 material_override = SubResource("StandardMaterial3D_f2sij")
+visible = false
 mesh = SubResource("CylinderMesh_7m2bi")
