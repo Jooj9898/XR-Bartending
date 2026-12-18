@@ -15,7 +15,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 [application]
 
 config/name="XR-Bartending"
-run/main_scene="uid://d2ublaecytr7m"
+run/main_scene="res://bartendings.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 
 [audio]
@@ -48,9 +48,18 @@ finger_tip=""
 
 theme/custom_font="uid://cit1v1hi7n43q"
 
+[layer_names]
+
+3d_physics/layer_1="Static World"
+3d_physics/layer_2="Dynamic World"
+3d_physics/layer_3="Pickable Objects"
+3d_physics/layer_17="Held Objects"
+3d_physics/layer_18="Player Hands"
+3d_physics/layer_20="Liquid Receivers"
+
 [physics]
 
-3d/default_gravity=0.0
+3d/default_gravity=9.8
 
 [rendering]
 
