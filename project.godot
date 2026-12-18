@@ -57,10 +57,6 @@ theme/custom_font="uid://cit1v1hi7n43q"
 3d_physics/layer_18="Player Hands"
 3d_physics/layer_20="Liquid Receivers"
 
-[physics]
-
-3d/default_gravity=9.8
-
 [rendering]
 
 renderer/rendering_method="mobile"
