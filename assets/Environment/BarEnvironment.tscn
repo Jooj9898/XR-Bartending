@@ -2,15 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://dmdna4hahdotv" path="res://assets/Environment/table.tscn" id="1_b1y8e"]
 [ext_resource type="PackedScene" uid="uid://yeyih7md55t6" path="res://assets/Environment/backbar.tscn" id="2_b1w2y"]
+[ext_resource type="PackedScene" path="res://assets/Gameplay/serving_station.tscn" id="2_ix6bh"]
 [ext_resource type="Material" uid="uid://c7galx3aq00eu" path="res://assets/Environment/Textures/Materials/dark_wood.tres" id="3_b1w2y"]
 [ext_resource type="PackedScene" uid="uid://cjcr3g0twmb8v" path="res://assets/Equipment/Bottles/gin_bottle.tscn" id="4_2x16a"]
-
 [ext_resource type="PackedScene" path="res://assets/Equipment/Bottles/vodka_bottle.tscn" id="5_vodka"]
 [ext_resource type="PackedScene" path="res://assets/Equipment/Bottles/tonic_bottle.tscn" id="6_tonic"]
-[ext_resource type="PackedScene" path="res://assets/Equipment/Bartender_tools/measuring_cup].tscn" id="7_jigger"]
-[ext_resource type="PackedScene" path="res://assets/Equipment/Bartender_tools/Shaker.tscn" id="8_shaker"]
-[ext_resource type="PackedScene" path="res://assets/Equipment/glass.tscn" id="9_glass"]
-[ext_resource type="Script" path="res://assets/Gameplay/equipment_reset.gd" id="10_reset"]
+[ext_resource type="PackedScene" uid="uid://4jasl3xanbll" path="res://assets/Equipment/Bartender_tools/measuring_cup].tscn" id="7_jigger"]
+[ext_resource type="PackedScene" uid="uid://bmjwe3d6e8x3s" path="res://assets/Equipment/Bartender_tools/Shaker.tscn" id="8_shaker"]
+[ext_resource type="PackedScene" uid="uid://chteb706fum5u" path="res://assets/Equipment/glass.tscn" id="9_glass"]
+[ext_resource type="Script" uid="uid://bi34gjdo3la61" path="res://assets/Gameplay/equipment_reset.gd" id="10_reset"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s0htk"]
 albedo_color = Color(0.20784314, 0.3019608, 0.23529412, 1)
@@ -25,6 +25,9 @@ albedo_color = Color(0.84705883, 0.78431374, 0.6666667, 1)
 
 [node name="BarEnvironment" type="Node3D" unique_id=1727930593]
 script = ExtResource("10_reset")
+
+[node name="ServingStation" parent="." unique_id=1788795838 instance=ExtResource("2_ix6bh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.77, 1.156, -0.65)
 
 [node name="Table" parent="." unique_id=286101736 instance=ExtResource("1_b1y8e")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0, 0)
@@ -107,17 +110,17 @@ material = SubResource("StandardMaterial3D_7m2bi")
 [node name="GinBottle" parent="." unique_id=1447170456 instance=ExtResource("4_2x16a")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 1.16, -0.6)
 
-[node name="VodkaBottle" parent="." instance=ExtResource("5_vodka")]
-position = Vector3(-0.35, 1.16, -0.6)
+[node name="VodkaBottle" parent="." unique_id=1479367090 instance=ExtResource("5_vodka")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 1.16, -0.6)
 
-[node name="TonicBottle" parent="." instance=ExtResource("6_tonic")]
-position = Vector3(-0.15, 1.16, -0.6)
+[node name="TonicBottle" parent="." unique_id=533546460 instance=ExtResource("6_tonic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 1.16, -0.6)
 
-[node name="MeasuringCup" parent="." instance=ExtResource("7_jigger")]
-position = Vector3(0.05, 1.16, -0.6)
+[node name="MeasuringCup" parent="." unique_id=5346972 instance=ExtResource("7_jigger")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05, 1.16, -0.6)
 
-[node name="Shaker" parent="." instance=ExtResource("8_shaker")]
-position = Vector3(0.24, 1.16, -0.6)
+[node name="Shaker" parent="." unique_id=186249335 instance=ExtResource("8_shaker")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 1.16, -0.6)
 
-[node name="Glass" parent="." instance=ExtResource("9_glass")]
-position = Vector3(0.43, 1.21, -0.6)
+[node name="Glass" parent="." unique_id=1725937353 instance=ExtResource("9_glass")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43, 1.21, -0.6)

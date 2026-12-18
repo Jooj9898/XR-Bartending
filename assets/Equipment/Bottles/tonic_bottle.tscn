@@ -15,7 +15,7 @@ position = Vector3(0, 0.0625, 0)
 shape = SubResource("Shape")
 
 [node name="Model" parent="." index="1"]
-transform = Transform3D(3.3e-06, 0, 0, 0, 0, -3.3e-06, 0, 5.326261194735779e-06, 0, 0, 0.06546741989942315, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 mesh = ExtResource("2")
 
 [node name="Pour" parent="." index="2"]

@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="PackedScene" path="res://assets/Equipment/Bottles/base_bottle.tscn" id="1"]
-[ext_resource type="ArrayMesh" path="res://assets/Equipment/Bottles/Models/Sketchfab_Scene_Object027_02 - Default_0.res" id="2"]
+[ext_resource type="ArrayMesh" path="res://assets/Equipment/Bottles/Models/vodka_normalized_mesh.tres" id="2"]
 
 [sub_resource type="CylinderShape3D" id="Shape"]
 height = 0.28
@@ -18,7 +18,7 @@ metallic = 0.15
 shape = SubResource("Shape")
 
 [node name="Model" parent="." index="1"]
-transform = Transform3D(0.0009876142590335842, 0, 0, 0, 0, -0.0009876142590335842, 0, 0.0009876142590335842, 0, -0.9789425465986389, -0.7054864441124963, -0.1041449853004199)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 mesh = ExtResource("2")
 material_override = SubResource("VodkaMaterial")
 
