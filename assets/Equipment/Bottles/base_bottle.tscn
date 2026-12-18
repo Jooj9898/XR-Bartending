@@ -50,3 +50,10 @@ amount = 100
 lifetime = 0.6
 process_material = SubResource("ParticleProcessMaterial_7m2bi")
 draw_pass_1 = SubResource("SphereMesh_f2sij")
+
+[node name="liquidray" type="RayCast3D" parent="Pour" index="1" unique_id=814693368]
+target_position = Vector3(0, -0.6, 0)
+collision_mask = 524288
+hit_from_inside = true
+collide_with_areas = true
+collide_with_bodies = false
